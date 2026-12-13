@@ -1,0 +1,8 @@
+Downloaded 2026-12-13 from the official Google Fonts CSS API, Latin subset.
+CSS API: https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Barlow+Condensed:wght@700&display=swap
+
+barlow-400-latin.woff2 | 22196 bytes | SHA256 b0a8ad37ac45f5fb22ced461576db72e44e295107aad7a9c8a7a4bad728fd03b | https://fonts.gstatic.com/s/barlow/v13/7cHpv4kjgoGqM7E_DMs5.woff2
+barlow-700-latin.woff2 | 22788 bytes | SHA256 2d797dd8b35dcb3413e1af9d7052b3f4f8c341a147cdcb01f4f06af80db53289 | https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3t-4s51os.woff2
+barlow-condensed-700-latin.woff2 | 22444 bytes | SHA256 3787a5a419171630e6890cfa47c4da067474d005cd0ff8dc11ec090fdc3ee2b8 | https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3bWuQ.woff2
+OFL-Barlow.txt | SHA256 186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f | https://github.com/google/fonts/blob/main/ofl/barlow/OFL.txt
+OFL-BarlowCondensed.txt | SHA256 186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f | https://github.com/google/fonts/blob/main/ofl/barlowcondensed/OFL.txt

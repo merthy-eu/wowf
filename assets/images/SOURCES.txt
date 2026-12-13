@@ -1,0 +1,7 @@
+Extracted 2026-12-13 byte-for-byte from committed index.html at b70d3c9.
+The wordmark PNG retains its original C2PA caBX provenance chunk.
+The PNG was not cropped or re-encoded because that could invalidate its provenance binding.
+Its visible transparent margins are cropped in CSS; visual appearance should remain the same.
+
+merthy-eu-wordmark.png | 1117326 bytes | SHA256 7183090076ce8ad4c6abd3bc1291faef0033ab32c96d6c9cf8f9cb1048a22f4c
+orgrimmar-gates.webp | 214354 bytes | SHA256 8c6e81f4db87b2bad9e974c0a16ff390e46bbc186438a8e67654c31da1ccfedb
