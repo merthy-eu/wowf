@@ -5,3 +5,10 @@ Its visible transparent margins are cropped in CSS; visual appearance should rem
 
 merthy-eu-wordmark.png | 1117326 bytes | SHA256 7183090076ce8ad4c6abd3bc1291faef0033ab32c96d6c9cf8f9cb1048a22f4c
 orgrimmar-gates.webp | 214354 bytes | SHA256 8c6e81f4db87b2bad9e974c0a16ff390e46bbc186438a8e67654c31da1ccfedb
+
+Merthy EU organisation icon: OpenAI-generated artwork supplied by the user on 2026-12-13.
+The original 500x500 PNG is preserved byte-for-byte, including any embedded provenance metadata.
+The 32x32 favicon and 180x180 Apple touch icon are deterministic Lanczos resizes of that original.
+merthy-eu-organisation.png | 403251 bytes | SHA256 25d2b342a1e0cf53f11f16e158b3cb84133a7c35c42a4d41a587acfecc6f830c
+favicon-32x32.png | 2630 bytes | SHA256 7d61f4c5bd6a668426f0682e7bfe00a3c78119d4c422e965725f24cfccd48c25
+apple-touch-icon.png | 59222 bytes | SHA256 0eef3db3da460d6db6dc7f41795bf95d9b8cf0ce7320988c20127b84831e4a9e
