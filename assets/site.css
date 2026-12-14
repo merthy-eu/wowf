@@ -81,11 +81,10 @@ section { padding-block: 76px; }
 .question { padding-top: 18px; border-top: 1px solid var(--line); }
 .question h3 { font-size: 25px; }
 .question p { margin: 0; color: var(--muted); font-size: 16px; }
+.question p + p { margin-top: 1em; }
+.question .loot-placeholder { padding: 12px 15px; border-left: 3px solid var(--gold); background: var(--surface); color: var(--text); }
 .join { margin: 20px auto 70px; padding: 50px; display: grid; grid-template-columns: 1fr 1fr; gap: 55px; border: 1px solid #7f302b; border-radius: 18px; background: radial-gradient(ellipse at right top, #72221e50, transparent 65%), #191616; }
-.steps { margin: 0; padding-left: 23px; color: var(--muted); }
-.steps li { padding: 0 0 16px 8px; }
-.steps li:last-child { padding-bottom: 0; }
-.steps strong { color: var(--text); }
+.join h3, .join strong { color: var(--text); }
 footer { display: flex; justify-content: space-between; gap: 20px; padding: 28px 0 35px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 #culture, #goals, #community, #join, #faq { scroll-margin-top: 24px; }
 .status { display: inline-block; margin: 0 0 13px; padding: 3px 8px; border: 1px solid #c1a16c66; border-radius: 4px; color: var(--gold); font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
