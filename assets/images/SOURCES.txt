@@ -12,3 +12,12 @@ The 32x32 favicon and 180x180 Apple touch icon are deterministic Lanczos resizes
 merthy-eu-organisation.png | 403251 bytes | SHA256 25d2b342a1e0cf53f11f16e158b3cb84133a7c35c42a4d41a587acfecc6f830c
 favicon-32x32.png | 2630 bytes | SHA256 7d61f4c5bd6a668426f0682e7bfe00a3c78119d4c422e965725f24cfccd48c25
 apple-touch-icon.png | 59222 bytes | SHA256 0eef3db3da460d6db6dc7f41795bf95d9b8cf0ce7320988c20127b84831e4a9e
+
+Guild section images: OpenAI-generated artwork created using ChatGPT and supplied by the user.
+The original PNG files are retained separately by the user.
+Converted to WebP on 2026-12-15 using cwebp -q 90; these files are compressed derivatives of the original artwork.
+Original dimensions and aspect ratios were preserved without cropping or resizing.
+Dimensions: guild_culture.webp 1672x941; guild_goals.webp 1448x1086; guild_community.webp 1672x941.
+guild_culture.webp | 530144 bytes | SHA256 fabbb994a6db20bd430652affbff4d8e975c49acc69c4a53942a37d2efc9187e
+guild_goals.webp | 568858 bytes | SHA256 6035b6c3b197c017b0c4a281d709aafcfafd6d2b2da668ed17523c9a424bb25b
+guild_community.webp | 253072 bytes | SHA256 688d70f62fe82b212571dad29113aed6aeeebefe9ab3673f5866e6b377614c1f
